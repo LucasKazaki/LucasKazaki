@@ -10,6 +10,7 @@ Expected graduation: **May 2027** · Minor: **Robotics and Autonomous Systems**
 | --- | --- |
 | [AnimeRPG](https://github.com/LucasKazaki/AnimeRPG) | Custom C++17/Win32 game-engine architecture, deterministic combat and abilities, landmark encounters, and 14 automated tests |
 | [RetainageReady](https://github.com/LucasKazaki/RetainageReady) | React 19 and TypeScript product prototype with validated financial calculations and intake workflows |
+| [Every Aircraft](https://github.com/LucasKazaki/EveryAircraft) | Python, Blender, and SQLite research-production system with evidence and media-rights provenance |
 | [TurtleBot 4 Maze Navigation](https://github.com/LucasKazaki/enae450-final-competition) | ROS 2, lidar reasoning, SLAM, command replay, and trajectory analysis |
 | [Soccer Video Analytics](https://github.com/LucasKazaki/Recreational-Video-Assistant-Referee-Senior-Research) | YOLOv8 detection, homography projection, team-color classification, and spatial heatmaps |
 
